@@ -35,7 +35,7 @@ function Courses() {
         <h2 className="text-gradient" style={{ margin: 0 }}>Available Courses</h2>
         {role === "admin" && (
           <a href="/create-course" className="btn">
-            + Create New Course
+            Create New Course
           </a>
         )}
       </div>

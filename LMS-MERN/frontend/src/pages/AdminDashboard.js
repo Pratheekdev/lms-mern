@@ -73,11 +73,11 @@ function AdminDashboard() {
                 <h2 className="text-gradient" style={{ margin: 0 }}>Admin Dashboard</h2>
                 {activeTab === "users" ? (
                     <button className="btn" onClick={() => setShowAddUser(!showAddUser)}>
-                        {showAddUser ? "Cancel" : "+ Add User"}
+                        {showAddUser ? "Cancel" : " Add User"}
                     </button>
                 ) : (
                     <a href="/create-course" className="btn">
-                        + Create Course
+                         Create Course
                     </a>
                 )}
             </div>

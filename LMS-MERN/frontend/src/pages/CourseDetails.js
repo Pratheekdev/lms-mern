@@ -230,7 +230,7 @@ function CourseDetails() {
 
                     {(role === "instructor" || role === "admin") && (
                         <div className="glass-card" style={{ border: "1px dashed var(--primary)", background: "rgba(99, 102, 241, 0.05)" }}>
-                            <h4>+ Add New Material</h4>
+                            <h4>Add New Material</h4>
                             <form onSubmit={handleAddMaterial}>
                                 <input
                                     type="text"
@@ -311,7 +311,7 @@ function CourseDetails() {
 
                     {(role === "instructor" || role === "admin") && (
                         <div className="glass-card" style={{ border: "1px dashed var(--primary)", background: "rgba(99, 102, 241, 0.05)", marginTop: "1rem" }}>
-                            <h4>+ Add New Quiz</h4>
+                            <h4>Add New Quiz</h4>
                             <input
                                 type="text"
                                 placeholder="Quiz Title"
@@ -352,7 +352,7 @@ function CourseDetails() {
                                 </div>
                             ))}
                             <div style={{ display: "flex", gap: "10px" }}>
-                                <button type="button" onClick={addQuestion} className="btn btn-secondary">+ Add Question</button>
+                                <button type="button" onClick={addQuestion} className="btn btn-secondary">Add Question</button>
                                 <button onClick={handleAddQuiz} className="btn">Create Quiz</button>
                             </div>
                         </div>
@@ -380,7 +380,7 @@ function CourseDetails() {
 
                     {(role === "instructor" || role === "admin") && (
                         <div className="glass-card" style={{ border: "1px dashed var(--primary)", background: "rgba(99, 102, 241, 0.05)", marginTop: "1rem" }}>
-                            <h4>+ Post New Assignment</h4>
+                            <h4>Post New Assignment</h4>
                             <form onSubmit={handleAddAssignment}>
                                 <input
                                     type="text"
